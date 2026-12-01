@@ -1,0 +1,29 @@
+# Installed with --no-deps (see the Dockerfile's torch-trap note), so
+# every transitive dependency the code actually imports is listed
+# explicitly. The base image already provides torch (ROCm build) and
+# Pillow; neither is listed here, so pip can never replace them.
+transformers>=4.49
+tokenizers>=0.21
+safetensors>=0.5
+huggingface-hub>=0.29
+accelerate>=1.4
+qwen-vl-utils>=0.0.8
+pypdf>=5.0
+requests>=2.32
+# transitive deps of the above, pinned explicitly because of --no-deps
+charset-normalizer>=3.0
+idna>=3.0
+urllib3>=2.0
+certifi>=2024.0
+fsspec>=2024.0
+filelock>=3.0
+httpx>=0.27
+httpcore>=1.0
+h11>=0.14
+anyio>=4.0
+sniffio>=1.3
+regex>=2024.0
+pyyaml>=6.0
+packaging>=23.0
+tqdm>=4.66
+numpy>=1.26
